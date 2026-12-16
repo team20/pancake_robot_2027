@@ -14,7 +14,7 @@ import org.wpilib.math.geometry.Translation2d;
 import org.wpilib.units.Units;
 
 public class Constants {
-	public static final boolean kCompBot = true;
+	public static final boolean kCompBot = false;
 	public static final boolean kLogging = true;
 
 	public static final class Subsystems {

@@ -54,13 +54,13 @@ public class Drive extends SubsystemBase {
 	private static Drive s_theDrive;
 
 	private final SwerveModule m_frontLeft = new SwerveModule(0, kFrontLeftCANCoderPort, kFrontLeftDrivePort,
-			kFrontLeftSteerPort, true);
+			kFrontLeftSteerPort, false);
 	private final SwerveModule m_frontRight = new SwerveModule(1, kFrontRightCANCoderPort, kFrontRightDrivePort,
-			kFrontRightSteerPort, false);
+			kFrontRightSteerPort, true);
 	private final SwerveModule m_backLeft = new SwerveModule(2, kBackLeftCANCoderPort, kBackLeftDrivePort,
-			kBackLeftSteerPort, true);
+			kBackLeftSteerPort, false);
 	private final SwerveModule m_backRight = new SwerveModule(3, kBackRightCANCoderPort, kBackRightDrivePort,
-			kBackRightSteerPort, false);
+			kBackRightSteerPort, true);
 
 	private final SwerveDriveKinematics m_kinematics = new SwerveDriveKinematics(
 			kFrontLeftLocation, kFrontRightLocation, kBackLeftLocation, kBackRightLocation);
